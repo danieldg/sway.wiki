@@ -3,6 +3,19 @@
 * Wire up "minimize" XDG action and wlr-foreign-toplevel
 * Windows should retain the workspace they were minimized from
 
+### Buttons on the window titlebar
+* Close windows by mouse (without adding a binding on the entire titlebar)
+* Switch workspaces (left/right)
+* Minimize (see above)
+* Maximize (also known as "move to new workspace and focus that workspace")
+* Fullscreen?
+* Floating toggle
+* Layout type toggle?
+* Given this long list of options, a user-customizable set of buttons would be better than a hard-coded list.  Swaybar has a possible useful interface for this.
+
+### Application icon in the titlebar
+* FYI: this is a pain to implement
+
 ### Fake Fullscreen
 * [Original](https://github.com/kennylevinsen/sway/tree/fakefullscreen)
 * [Updated](https://github.com/danieldg/sway/tree/fakefullscreen)
